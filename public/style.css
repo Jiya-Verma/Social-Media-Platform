@@ -1,0 +1,49 @@
+:root{--bg:#f4f2ee;--card:#fff;--ink:#1d1b26;--mute:#6f6c7a;--line:#e3dfd8;--blue:#2438e8;--blue-d:#1a2bc0;--heart:#e8274b}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 "Trebuchet MS","Segoe UI",system-ui,sans-serif}
+a{color:inherit;text-decoration:none}
+button{font:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
+.auth{max-width:380px;margin:12vh auto;padding:0 20px}
+.auth h1{font:700 3.2rem/1 Georgia,serif;letter-spacing:-.03em;margin:0 0 .3rem;color:var(--blue)}
+.auth p{color:var(--mute);margin:0 0 1.5rem}
+input,textarea{width:100%;padding:.7rem .8rem;border:1.5px solid var(--line);border-radius:10px;font:inherit;background:#fff;margin-bottom:.7rem}
+textarea{resize:vertical;min-height:70px}
+.btn{background:var(--blue);color:#fff;border:0;border-radius:999px;padding:.55rem 1.2rem;font-weight:700}
+.btn:hover{background:var(--blue-d)}
+.btn.ghost{background:transparent;color:var(--blue);border:1.5px solid var(--blue)}
+.btn.ghost:hover{background:#eceeff}
+.btn.sm{padding:.3rem .9rem;font-size:.9rem}
+.link{background:none;border:0;color:var(--blue);padding:0;font-weight:700}
+.err{color:var(--heart);min-height:1.4em;margin:.2rem 0 .6rem;font-size:.92rem}
+header{position:sticky;top:0;background:var(--bg);border-bottom:1.5px solid var(--line);z-index:5}
+header div{max-width:880px;margin:auto;display:flex;align-items:center;gap:1.2rem;padding:.7rem 20px}
+.logo{font:700 1.6rem Georgia,serif;color:var(--blue);margin-right:auto;letter-spacing:-.02em}
+header a.on{border-bottom:3px solid var(--blue)}
+header a{padding:.2rem 0;font-weight:700}
+main{max-width:880px;margin:auto;padding:20px;display:grid;grid-template-columns:1fr 240px;gap:28px}
+@media(max-width:720px){main{grid-template-columns:1fr}aside{order:-1}}
+.tabs{display:flex;gap:1rem;margin-bottom:1rem}
+.tabs button{background:none;border:0;padding:.3rem 0;font-weight:700;color:var(--mute)}
+.tabs button.on{color:var(--ink);border-bottom:3px solid var(--blue)}
+.box,.post{background:var(--card);border:1.5px solid var(--line);border-radius:14px;padding:1rem;margin-bottom:.9rem}
+.box .row{display:flex;justify-content:space-between;align-items:center}
+.count{color:var(--mute);font-size:.85rem}
+.post .who{font-weight:700}
+.post .when{color:var(--mute);font-size:.85rem;margin-left:.5rem;font-weight:400}
+.post p{margin:.4rem 0 .7rem;white-space:pre-wrap;word-break:break-word;font-size:1.05rem}
+.acts{display:flex;gap:1.1rem}
+.acts button{background:none;border:0;color:var(--mute);padding:0;font-weight:700}
+.acts button.liked{color:var(--heart)}
+.acts .del{margin-left:auto;font-weight:400}
+.comments{border-top:1.5px dashed var(--line);margin-top:.8rem;padding-top:.7rem}
+.comments .c{margin-bottom:.5rem;font-size:.95rem}
+.comments form{display:flex;gap:.5rem}
+.comments input{margin:0}
+.profile h2{font:700 2rem Georgia,serif;margin:0}
+.profile .stats{display:flex;gap:1.2rem;color:var(--mute);margin:.5rem 0}
+.profile .stats b{color:var(--ink)}
+aside .box h3{margin:0 0 .6rem;font-size:1rem}
+aside .s{display:flex;justify-content:space-between;align-items:center;margin-bottom:.5rem}
+.empty{color:var(--mute);text-align:center;padding:2rem 1rem}
+@media(prefers-reduced-motion:no-preference){.btn{transition:background .15s}}
